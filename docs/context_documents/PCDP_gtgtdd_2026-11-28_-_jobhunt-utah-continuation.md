@@ -7,6 +7,8 @@ Starting with:
 - Load the companion November 28 LN and preserve its evidence/status distinctions.
 - Resume existing job records; do not duplicate the seven November 22 applications.
 - When Dave is ready, inspect the OpenTrain AI and JetHead messages for actual requested next steps.
+- Remind Dave to rename this chat to "Job_hunt_2026_01.4_begin2026-11-28T133151-0700" in the ChatGPT UI.
+  - Doing this after receiving the Context Document, confirming with Dave that you've received it and are ready to start with the suggestion of renaming the chat.
 
 ---
 
