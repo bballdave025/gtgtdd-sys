@@ -20,6 +20,8 @@ This continues discussion begun in:
 
 "Job_hunt_2026_01.3_" (abbreviated current title; historical full title is recorded in the LN).
 
+DWB. Inserting it here, too. "Job_hunt_2026_01.3_thru2026-10-27T080000-0400"
+
 Companion:
 [LN_gtgtdd_2026-11-28_ctx01_-_jobhunt-utah-continuation.md](./LN_gtgtdd_2026-11-28_ctx01_-_jobhunt-utah-continuation.md)
 
