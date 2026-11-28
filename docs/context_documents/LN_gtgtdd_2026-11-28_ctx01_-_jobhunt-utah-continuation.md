@@ -26,6 +26,7 @@ The October predecessor records the expanded title as
 Current complete UI title was not independently inspected.
 Conversation URL visible in earlier screenshots:
 https://chatgpt.com/c/6aca5446-6ce4-83ea-9e7c-580b7def8b87
+DWB. Confirming on 2026-11-28: "Job_hunt_2026_01.3_thru2026-10-27T080000-0400"
 
 **Also involving:**
 - uGTgtdD task orchestration and Anastasia-facing job reports
