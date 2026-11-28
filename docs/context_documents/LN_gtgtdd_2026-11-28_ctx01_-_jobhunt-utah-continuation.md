@@ -55,7 +55,7 @@ Enable a new chat to continue without asking Dave to reconstruct the November wo
 
 ## 1. Resume here
 
-1. On receiving the LN, acknowledge receipt and readiness; do not automatically begin an exhaustive account sweep.
+1. On receiving the LN, acknowledge receipt and readiness; do not automatically begin an exhaustive account sweep. Do, however, remind Dave to rename this chat to "Job_hunt_2026_01.4_begin2026-11-28T133151-0700" in the ChatGPT UI.
 2. The highest-value unresolved job actions are the **OpenTrain AI** and **JetHead Development** employer messages. Inspect actual messages and identify requests/deadlines before drafting replies.
 3. Preserve RMMFB work blocks. Applications and small portfolio updates fit into separate bounded blocks; breaks can also be actual rest.
 4. Reconcile actions with existing Asana and Sheets records before creating records or duplicating applications.
