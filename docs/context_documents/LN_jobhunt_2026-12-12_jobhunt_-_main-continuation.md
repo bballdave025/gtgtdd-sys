@@ -12,12 +12,12 @@
 
 **Intent:** Immediate planned changeover; stop the old chat after writing two LN/PCDP pairs.
 
-Use newer evidence over historical checkpoints; minimize re-derivation. Public repository: private interview transcripts, financial amounts, contacts and family details remain in original chat or authorized private records. All new filenames lowercase; optional tag klasprep, no numbered ctx tags.
+Use newer evidence over historical checkpoints; minimize re-derivation. Public repository: private interview transcripts, financial amounts, contacts and family details remain in original chat or authorized private records.
 
 *ENDOF: Context Document Header*
 
 ## Continuity
-Read [Dec 10 LN](LN_jobhunt_2026-12-10_ctx01_-_klas-phone-screen-and-portfolio-continuation.md) and its earlier November 28 links for prior job history, evidence protocol, tracker/source pointers, résumé facts, networking and KLAS preparation. [Evidence protocol](../job-hunt-evidence-protocol.md). This checkpoint supersedes the pre-interview status. Specialized [klasprep LN](ln_jobhunt_2026-12-12_klasprep_-_technical-interview.md). Separate [RWKV learning PCDP](PCDP_rwkvbetter_2026-12-10_-_learning-through-correction.md) remains valid. Do not re-audit everything.
+Read [Dec 10 LN](LN_jobhunt_2026-12-10_ctx01_-_klas-phone-screen-and-portfolio-continuation.md) and its earlier November 28 links for prior job history, evidence protocol, tracker/source pointers, résumé facts, networking and KLAS preparation. [Evidence protocol](../job-hunt-evidence-protocol.md). This checkpoint supersedes the pre-interview status. Specialized [klasprep LN](LN_jobhunt_2026-12-12_klasprep_-_technical-interview.md). Separate [RWKV learning PCDP](PCDP_rwkvbetter_2026-12-10_-_learning-through-correction.md) remains valid. Do not re-audit everything.
 
 ## Immediate priorities, Dec 12
 - First receive spouse-supplied SMS job links; her suggestions take precedence over assistant-generated leads. Quick application run and Massachusetts DUA work-search evidence for week ending Dec 12; check actual submissions and duplicates, apply efficiently, preserve receipts, do not claim certification without evidence. Target suitable spouse leads before noon, without sacrificing meals/breaks or getting stuck. User sends correspondence himself unless explicitly directs otherwise.
