@@ -1,0 +1,39 @@
+*BEGIN: Context Document Header*
+
+# CONTEXT DOCUMENT — Continuation
+
+**Project:** jobhunt — main
+
+**Prepared at:** 1797092587_2026-12-12T09:23:07-0700 (intake clock, America/Denver)
+
+**Continued from chat:** Job_hunt_2026_01.4_begin2026-11-28T133151-0700
+
+**User:** @bballdave025
+
+**Intent:** Immediate planned changeover; stop the old chat after writing two LN/PCDP pairs.
+
+Use newer evidence over historical checkpoints; minimize re-derivation. Public repository: private interview transcripts, financial amounts, contacts and family details remain in original chat or authorized private records. All new filenames lowercase; optional tag klasprep, no numbered ctx tags.
+
+*ENDOF: Context Document Header*
+
+## Continuity
+Read [Dec 10 LN](LN_jobhunt_2026-12-10_ctx01_-_klas-phone-screen-and-portfolio-continuation.md) and its earlier November 28 links for prior job history, evidence protocol, tracker/source pointers, résumé facts, networking and KLAS preparation. [Evidence protocol](../job-hunt-evidence-protocol.md). This checkpoint supersedes the pre-interview status. Specialized [klasprep LN](ln_jobhunt_2026-12-12_klasprep_-_technical-interview.md). Separate [RWKV learning PCDP](PCDP_rwkvbetter_2026-12-10_-_learning-through-correction.md) remains valid. Do not re-audit everything.
+
+## Immediate priorities, Dec 12
+- First receive spouse-supplied SMS job links; her suggestions take precedence over assistant-generated leads. Quick application run and Massachusetts DUA work-search evidence for week ending Dec 12; check actual submissions and duplicates, apply efficiently, preserve receipts, do not claim certification without evidence. Target suitable spouse leads before noon, without sacrificing meals/breaks or getting stuck. User sends correspondence himself unless explicitly directs otherwise.
+- Protect approximately four hours per day for RMMFB publication, possibly less on Sunday. Keep job applications separate from portfolio polishing. RMMFB baseline/heatmap/transfer learning execution belongs to its own specialist; do not reopen rights or sealed splits without reason.
+- Later application block: assistant's leads and exchange with spouse's ChatGPT via user-pasted handoffs, not direct private chat access. Obtain its independent ideas and spouse's own priorities before supplying our ranking to avoid anchoring. Request her aesthetic feedback on portfolio presentation. Make her contribution visible through actual outcomes.
+- **Ask, do not yet create**, a four-to-five-day time-blocked plan for family discussion, Sat Dec 12 through Tue Dec 15 (optional Wed). Include spouse leads and aesthetic review, RMMFB protected blocks, Monday Utah DWS / Massachusetts DUA appeal versus wage-record release/Utah claim options (verify official rules before advising; no decision yet), creditor hardship/deferment outreach today where possible and Monday otherwise, Monday after 18:00 protected family time. Simplify. Financial pressure is real; detailed amounts and reasons remain private. Do not imply unemployment eligibility or creditor relief guaranteed. User wants a suitable long-term role rather than immediately repeating a lengthy warehouse detour; weigh actual constraints with user.
+
+## KLAS status
+Applied Dec 5, ADP 600667 / req 1053. HR call completed Dec 10. User believes it went well. No team invitation confirmed. Recruiter said decision Friday afternoon or beginning next week after remaining screens; automatic summary overstated advancement. Both Gmail accounts checked Dec 11 23:22 MST: no new KLAS correspondence found. Recheck when requested. Transcript pasted in two parts Dec 11, user reports permission to retain audio; private archive not verified. 20 print cards and complete packet created Dec 10, references include actual submitted résumé, archived JD summary, Hiring Character First and Survey Updates PDFs. Find original chat attachments or authorized KLAS Drive folder, not guessed sandbox paths. Prior networking and source links in Dec 10 LN. No tracker or calendar reconciliation verified after call; inspect before updating. Technical research/stats ideas in klasprep companion.
+
+## Portfolio (integrated here rather than third pair)
+Already presentable: [Higgs](https://github.com/bballdave025/higgs_boson_visualized), [job word frequency polished branch](https://github.com/bballdave025/job-app-word-freq/tree/polished-5part-presented), [English GORF](https://github.com/bballdave025/english-gorf), [multimodal Jupyter logger](https://github.com/bballdave025/multimodal-jupy-logger) (experimental), [IP notes](https://github.com/bballdave025/dwb-ip-notes) (ideas, not implementations). User wants near-finished projects with 1–2 hours to compelling presentation rather than exhaustive refactor. Independent preliminary README-based ranking before user's additions: bilingual-boundary-lab (existing figures, samples, 19 tests documented), text-cleanroom (synthetic before/after), pocket-cocktail-party (synthetic mix/recovery), jabbervec-l2v (tiny trained character model/PCA, verify execution), nyquist-text-existence (illustrative degradation). No code run by jobhunt, estimates conditional. User subsequently requests reconsideration, not automatic displacement:
+- [NTEC](https://github.com/bballdave025/nyquist-text-existence): existing experimental design for batch prompting several frontier models via free/low-cost CLI/API, varied disclosure of own candidate measures versus clean/partial slate, collect model/version/prompt/response/cost and mathematical definitions; compute candidate measures on 3–4 authorized or synthetic questionable-readability images across scales. Investigate different structural collapse points, not assume simultaneous collapse. Exploratory demonstration, not preregistered confirmatory run; preserve locked image/resampling protocol. Distinguish text existence/detectability from readability and model confidence. Japanese kana analogy tentative, verify before using. Do not spend money or transmit private data without approval.
+- [latent-forge](https://github.com/bballdave025/latent-forge): existing README and docs/experiment_plan.md specify Amazon rating recommendation, holdout MSE, item mean/rank-1 baseline, global/user/item bias then low-rank factors; course/MLU inspiration. User says extensive preparation needs one attractive result; actual result not verified. Inspect notebooks/local outputs, choose one reproducible comparison, no fabricated scores.
+- [compare-std-rnn-w-lstm](https://github.com/bballdave025/compare-std-rnn-w-lstm): START_HERE explicitly says no cleaned dataset or trained model claimed; manual recurrent cells, Amazon Reviews, rating polarity proxy, consistent splits. Likely more than polish unless local results exist. Consider small bounded runnable comparison.
+- [bilingual-boundary-lab](https://github.com/bballdave025/bilingual-boundary-lab): Experiment 00 notes verified, 2,895,061 chars, 450,660 normalized tokens, 6,370 script runs; script not language identity, Latin max 599 tokens, rounded log radius, NFKD loses accents. n-gram baseline exists; add RNN/LSTM only as controlled separate comparison, not prerequisite to present existing work. Feynman/Twain alternative for model/style comparisons; exact repo unverified. Maintain breadth beyond KLAS. Re-rank after checking actual runnable outputs, with user's and spouse's input. General job alerts from Dec 11: Intermountain Health AI/ML Engineer I, Space Dynamics Laboratory AI/ML Software Engineer Space Systems, Pindrop Research Scientist Deepfake Detection & Authentication; not recruiter outreach or verified full JDs.
+
+## Resume action
+Confirm receipt/readiness; ask for spouse's links or whether user wants the requested family-facing schedule drafted now. Do not start schedule before asked. No applications, research execution, contact outreach, or tracker changes made by checkpoint creation.
