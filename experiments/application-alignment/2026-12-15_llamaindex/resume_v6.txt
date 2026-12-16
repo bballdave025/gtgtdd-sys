@@ -1,0 +1,58 @@
+David BLACK
+Document Analysis | Applied Machine Learning | Research Engineering
+Bountiful, Utah | [contact redacted]
+linkedin.com/in/thedavidwblack | github.com/bballdave025
+PROFILE
+Physicist and applied ML researcher working at the intersection of historical-document imagery, annotation systems, speech recognition and scientific software. Builds reproducible datasets and evaluation tools, investigates failure modes, and brings research code into engineering workflows.
+DOCUMENT ENGINEERING EXPERIENCE
+FamilySearch | Data Analyst and ML Research Collaboration, contractor
+Salt Lake City, UT | 2016 - 2017; subsequent volunteer research
+• Developed Java annotation software for handwriting and machine-text discrimination, increasing estimated labeling throughput tenfold and enabling large-scale preparation of neural-network training and testing data.
+• Extended document segmentation software to support rectilinear polygonal regions, JPEG2000 imagery and Aletheia-compatible XML output; incorporated annotator feedback and implemented data-integrity checks.
+• Helped create a roughly 20,000-document, 12-language corpus as one of three main contributors; developed classification and data-preparation workflows.
+• Built catalog-derived metadata and batched archival-image acquisition workflows at multi-million-image scale; evaluated third-party Asian-language OCR with Java/JNI/C++ interfaces.
+• Evaluated feasibility and privacy constraints for international archival-data initiatives.
+Church History Department | Document Specialist, contractor
+Granite Mountain Records Vault | August 2017 - April 2018
+• Digitized historical microfilm collections and documented challenging document characteristics and potential opportunities for automated information extraction, drawing on prior FamilySearch research experience.
+SELECTED RESEARCH
+RMMFB | Reused manuscript material in historical imagery
+Research with a coauthor; manuscript and model experiments ongoing
+• Curated 3,331 historical-document images with task-specific labels, difficult negatives, provenance tracking, and scripted quality assurance.
+• Assembled a 106,830-image in-the-wild candidate corpus through expanded search; developed acquisition and filtering workflows for historical imagery. Investigating classification, segmentation, multi-resolution preprocessing and model evaluation for difficult manuscript fragments.
+NTEC | Nyquist Text Existence
+Independent research
+• Developing a model-agnostic framework for determining whether sampled or downsampled imagery retains evidence of writing before OCR or recognition.
+• Investigating gradient and Fourier descriptors, sampling limits, and negative controls; public preregistration and addenda on OSF.
+LLM adaptation | FamilySearch-related volunteer research and independent learning
+• Studied RWKV Eagle and Finch architectures through FamilySearch-related volunteer research in 2024-2025. Subsequently revisited exploratory FLAN-T5 LoRA experiments to investigate architecture compatibility, training configuration and evaluation methodology.
+PROFESSIONAL EXPERIENCE
+Amazon AGI Data Services | Machine Learning Data Associate III
+Boston, MA | November 2025 - October 2026
+• Developed Python/Jupyter annotation tooling, with components used in an internal dataflow; investigated filename-encoding problems and delivered a technical report.
+• Analyzed evaluation-rubric dependencies and their implications for interpreting feedback used in AI learning; performed reasoning-intensive annotation and evaluation supporting frontier AI systems.
+CaptionCall / Sorenson | Speech Science and ML Researcher, contractor
+Salt Lake City, UT | May 2018 - March 2023
+• First to arrive among the initial five Speech Science and ML team members after the VP; selected research datasets, scoring and normalization conventions, and a Unix-like tooling environment (Cygwin). Mentored interns in applying software engineering to scientific research.
+• Developed reproducible speech recognition benchmarking workflows using NIST scoring tools, standardized transcript normalization and automated word-error-rate (WER) analysis. Maintained a Python scoring package for approximately three years; supported production C# integration, regression testing, documentation and handoff.
+• Contributed to acquisition, creation, curation and management of purchased, open-source and internally collected speech datasets at hundreds-of-thousands-of-files scale; developed Python/Pandas and Unix data-analysis utilities.
+• Implemented existing HMM and third-party SVM models for silence detection; contributed to feature engineering, implementation discussions and analysis for an in-house SVM.
+• Collaborated across research, engineering, product, legal and advocacy teams on data acquisition, privacy and evaluation under FCC/ADA constraints.
+UC Riverside / PHENIX Collaboration | Graduate Research Assistant
+Riverside, CA / Brookhaven National Laboratory | 2010 - 2013
+• Investigated particle-identification measurements and detector modeling; developed database-backed diagnostics for scientific data processing using Perl and PostgreSQL.
+• Wrote and extended C++ numerical simulation and analysis code on Linux, including GEANT/PYTHIA workflows; supported RHIC heavy-ion data flow and near-real-time QA with detector and acquisition specialists.
+ADDITIONAL EXPERIENCE
+Snow College | Physics / Mathematics Instructor | Ephraim, UT | 2014 - 2015
+Kindex | Metadata / Search Consulting | Utah | 2023
+Amazon SLC4 | Fulfillment Operations | Salt Lake City, UT | 2023 - 2025
+TECHNICAL SKILLS
+Programming: Python, Java, C++, SQL/PostgreSQL, Bash/Linux, Perl, Git, XML/JSON; gcc/g++, make/CMake, gdb, valgrind.
+ML and scientific tools: NumPy, SciPy, Pandas, scikit-learn, OpenCV, Jupyter, PyTorch, TensorFlow/Keras, spaCy, NLTK; prior MATLAB and Mathematica.
+Methods: speech recognition, computer vision, document analysis, experimental design, statistical analysis, dataset curation, annotation, error analysis, model evaluation, regression testing, reproducibility, technical documentation and AI-assisted research workflows.
+EDUCATION
+M.S. Physics, University of California, Riverside
+B.S. Physics, Brigham Young University - minors in Mathematics and French
+RESEARCH OUTPUTS & INTELLECTUAL PROPERTY
+Contributed to 27 PHENIX particle-physics publications.
+U.S. Patent 11,017,778, Switching Between Speech Recognition Systems (May 2021).
