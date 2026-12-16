@@ -1,0 +1,1367 @@
+{
+  "original": {
+    "v4": {
+      "resume": {
+        "words": 690,
+        "lexical_cosine": 0.084583,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.86,
+        "evidence_strength": 0.775,
+        "evidence_density_per_100_words": 11.2319,
+        "oov_feature_fraction": 0.1451,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation tools",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated third-party Asian-language OCR",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "polygonal segmentation",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA summarization",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "WER) scoring package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python/Jupyter annotation tooling",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "adjacent",
+            "anchor": "PyTorch",
+            "source": "R0 (listed skill only)"
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "technical report",
+            "source": "R0/L0"
+          }
+        }
+      },
+      "letter": {
+        "words": 310,
+        "lexical_cosine": 0.110684,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.81,
+        "evidence_strength": 0.75,
+        "evidence_density_per_100_words": 24.1935,
+        "oov_feature_fraction": 0.5105,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation software",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated OCR for Asian-language documents",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "classification, segmentation",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA experiments",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python evaluation package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python evaluation package",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "regression tests and documentation",
+            "source": "R0/L0"
+          }
+        }
+      },
+      "combined": {
+        "words": 1000,
+        "lexical_cosine": 0.10237,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.86,
+        "evidence_strength": 0.775,
+        "evidence_density_per_100_words": 7.75,
+        "oov_feature_fraction": 0.2436,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation tools",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated third-party Asian-language OCR",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "polygonal segmentation",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA summarization",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "WER) scoring package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python/Jupyter annotation tooling",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "adjacent",
+            "anchor": "PyTorch",
+            "source": "R0 (listed skill only)"
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "technical report",
+            "source": "R0/L0"
+          }
+        }
+      }
+    },
+    "v5": {
+      "resume": {
+        "words": 752,
+        "lexical_cosine": 0.092126,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.86,
+        "evidence_strength": 0.775,
+        "evidence_density_per_100_words": 10.3059,
+        "oov_feature_fraction": 0.2471,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation software",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated third-party Asian-language OCR",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "classification, segmentation",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA experiments",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python scoring package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python/Jupyter annotation tooling",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "adjacent",
+            "anchor": "PyTorch",
+            "source": "R0 (listed skill only)"
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "technical report",
+            "source": "R0/L0"
+          }
+        }
+      },
+      "letter": {
+        "words": 356,
+        "lexical_cosine": 0.136158,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.63,
+        "evidence_strength": 0.63,
+        "evidence_density_per_100_words": 17.6966,
+        "oov_feature_fraction": 0.5714,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation software",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated OCR for Asian-language documents",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "3,331 historical-document ",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python evaluation package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python evaluation package",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "regression tests and documentation",
+            "source": "R0/L0"
+          }
+        }
+      },
+      "combined": {
+        "words": 1108,
+        "lexical_cosine": 0.11477,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.86,
+        "evidence_strength": 0.775,
+        "evidence_density_per_100_words": 6.9946,
+        "oov_feature_fraction": 0.3382,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation software",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated third-party Asian-language OCR",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "classification, segmentation",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA experiments",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python scoring package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python/Jupyter annotation tooling",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "adjacent",
+            "anchor": "PyTorch",
+            "source": "R0 (listed skill only)"
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "technical report",
+            "source": "R0/L0"
+          }
+        }
+      }
+    }
+  },
+  "equivalent_markers": {
+    "layout_segmentation": "rectilinear polygonal regions|document segmentation (?:software|tools)",
+    "benchmarks": "speech recognition benchmarking workflows|word-error-rate \\(WER\\) analysis",
+    "post_training": "FLAN-T5 experiments"
+  },
+  "expanded": {
+    "v4": {
+      "resume": {
+        "words": 690,
+        "lexical_cosine": 0.084583,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.86,
+        "evidence_strength": 0.775,
+        "evidence_density_per_100_words": 11.2319,
+        "oov_feature_fraction": 0.1451,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation tools",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated third-party Asian-language OCR",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "polygonal segmentation",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA summarization",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "WER) scoring package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python/Jupyter annotation tooling",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "adjacent",
+            "anchor": "PyTorch",
+            "source": "R0 (listed skill only)"
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "technical report",
+            "source": "R0/L0"
+          }
+        }
+      },
+      "letter": {
+        "words": 310,
+        "lexical_cosine": 0.110684,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.81,
+        "evidence_strength": 0.75,
+        "evidence_density_per_100_words": 24.1935,
+        "oov_feature_fraction": 0.5105,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation software",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated OCR for Asian-language documents",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "classification, segmentation",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA experiments",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python evaluation package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python evaluation package",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "regression tests and documentation",
+            "source": "R0/L0"
+          }
+        }
+      },
+      "combined": {
+        "words": 1000,
+        "lexical_cosine": 0.10237,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.86,
+        "evidence_strength": 0.775,
+        "evidence_density_per_100_words": 7.75,
+        "oov_feature_fraction": 0.2436,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation tools",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated third-party Asian-language OCR",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "polygonal segmentation",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA summarization",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "WER) scoring package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python/Jupyter annotation tooling",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "adjacent",
+            "anchor": "PyTorch",
+            "source": "R0 (listed skill only)"
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "technical report",
+            "source": "R0/L0"
+          }
+        }
+      }
+    },
+    "v5": {
+      "resume": {
+        "words": 752,
+        "lexical_cosine": 0.092126,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.86,
+        "evidence_strength": 0.775,
+        "evidence_density_per_100_words": 10.3059,
+        "oov_feature_fraction": 0.2471,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation software",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated third-party Asian-language OCR",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "document segmentation software",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA experiments",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "speech recognition benchmarking workflows",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python/Jupyter annotation tooling",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "adjacent",
+            "anchor": "PyTorch",
+            "source": "R0 (listed skill only)"
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "technical report",
+            "source": "R0/L0"
+          }
+        }
+      },
+      "letter": {
+        "words": 356,
+        "lexical_cosine": 0.136158,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.73,
+        "evidence_strength": 0.71,
+        "evidence_density_per_100_words": 19.9438,
+        "oov_feature_fraction": 0.5714,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation software",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated OCR for Asian-language documents",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "document segmentation tools",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 experiments",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "3,331 historical-document ",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python evaluation package",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python evaluation package",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "regression tests and documentation",
+            "source": "R0/L0"
+          }
+        }
+      },
+      "combined": {
+        "words": 1108,
+        "lexical_cosine": 0.11477,
+        "semantic_cosine": null,
+        "requirement_coverage": 0.86,
+        "evidence_strength": 0.775,
+        "evidence_density_per_100_words": 6.9946,
+        "oov_feature_fraction": 0.3382,
+        "criterion_details": {
+          "doc_images": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "annotation software",
+            "source": "R0/L0"
+          },
+          "ocr": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "evaluated third-party Asian-language OCR",
+            "source": "R0"
+          },
+          "layout_segmentation": {
+            "weight": 6,
+            "level": "direct",
+            "anchor": "document segmentation software",
+            "source": "R0/L0"
+          },
+          "hands_on_training": {
+            "weight": 8,
+            "level": "adjacent",
+            "anchor": "FLAN-T5 LoRA",
+            "source": "D/R0 (adjacent only)"
+          },
+          "vlm_training": {
+            "weight": 6,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "post_training": {
+            "weight": 4,
+            "level": "adjacent",
+            "anchor": "LoRA experiments",
+            "source": "D (exploratory only)"
+          },
+          "dataset": {
+            "weight": 10,
+            "level": "direct",
+            "anchor": "20,000-document",
+            "source": "R0/L0"
+          },
+          "synthetic_data": {
+            "weight": 5,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "benchmarks": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "speech recognition benchmarking workflows",
+            "source": "R0/L0"
+          },
+          "experiment": {
+            "weight": 8,
+            "level": "direct",
+            "anchor": "difficult negatives",
+            "source": "R0/L0/D"
+          },
+          "python": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "Python/Jupyter annotation tooling",
+            "source": "R0/L0"
+          },
+          "pytorch": {
+            "weight": 5,
+            "level": "adjacent",
+            "anchor": "PyTorch",
+            "source": "R0 (listed skill only)"
+          },
+          "prod": {
+            "weight": 7,
+            "level": "direct",
+            "anchor": "production C# integration",
+            "source": "R0/L0"
+          },
+          "latency_cost": {
+            "weight": 3,
+            "level": "gap",
+            "anchor": null,
+            "source": null
+          },
+          "autonomy": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "initial five",
+            "source": "R0/D/D2"
+          },
+          "comm": {
+            "weight": 5,
+            "level": "direct",
+            "anchor": "technical report",
+            "source": "R0/L0"
+          }
+        }
+      }
+    }
+  },
+  "v5_audit": [
+    {
+      "document": "resume",
+      "anchor": "increasing estimated labeling throughput tenfold",
+      "basis": "Applicant recalls a conservative calculation; original numerical records unavailable for current verification.",
+      "found": true
+    },
+    {
+      "document": "resume",
+      "anchor": "rectilinear polygonal regions",
+      "basis": "Historical work notes on Image Snippeter; distinct from annotation throughput project.",
+      "found": true
+    },
+    {
+      "document": "resume",
+      "anchor": "Church History Department",
+      "basis": "Historical Document Specialist role, not FamilySearch employment.",
+      "found": true
+    },
+    {
+      "document": "resume",
+      "anchor": "RWKV Eagle and Finch",
+      "basis": "Applicant correction; model study only, no model size claim.",
+      "found": true
+    },
+    {
+      "document": "resume",
+      "anchor": "revisited exploratory FLAN-T5 LoRA experiments",
+      "basis": "Applicant clarification; no validated fine-tuning performance claim.",
+      "found": true
+    },
+    {
+      "document": "resume",
+      "anchor": "third-party SVM models for silence detection",
+      "basis": "Applicant confirms third-party model implementation, in-house model discussed/analyzed but not authored.",
+      "found": true
+    },
+    {
+      "document": "resume",
+      "anchor": "spaCy, NLTK",
+      "basis": "Applicant confirms experience; no unsupported proficiency adjective.",
+      "found": true
+    },
+    {
+      "document": "resume",
+      "anchor": "speech recognition benchmarking workflows using NIST scoring tools",
+      "basis": "Applicant confirms normalization/scoring and dataset contribution; prior employment records and discussion.",
+      "found": true
+    },
+    {
+      "document": "letter",
+      "anchor": "increased estimated labeling throughput tenfold",
+      "basis": "Applicant-attested estimate, no raw proprietary counts.",
+      "found": true
+    },
+    {
+      "document": "letter",
+      "anchor": "open to relocating for the San Francisco hybrid role",
+      "basis": "Applicant explicitly confirms relocation viable with spouse.",
+      "found": true
+    }
+  ],
+  "v5_anchor_checks_pass": true,
+  "audit_note": "Applicant-attested and historical consistency review; not independent verification. Prior v4 statement about presently validated underlying numbers superseded by applicant clarification."
+}
