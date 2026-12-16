@@ -1,0 +1,326 @@
+{
+  "scores": {
+    "resume": {
+      "words": 755,
+      "lexical_cosine": 0.092425,
+      "semantic_cosine": null,
+      "requirement_coverage": 0.86,
+      "evidence_strength": 0.775,
+      "evidence_density_per_100_words": 10.2649,
+      "oov_feature_fraction": 0.2572,
+      "criterion_details": {
+        "doc_images": {
+          "weight": 8,
+          "level": "direct",
+          "anchor": "annotation software",
+          "source": "R0/L0"
+        },
+        "ocr": {
+          "weight": 6,
+          "level": "direct",
+          "anchor": "evaluated third-party Asian-language OCR",
+          "source": "R0"
+        },
+        "layout_segmentation": {
+          "weight": 6,
+          "level": "direct",
+          "anchor": "classification, segmentation",
+          "source": "R0/L0"
+        },
+        "hands_on_training": {
+          "weight": 8,
+          "level": "adjacent",
+          "anchor": "FLAN-T5 LoRA",
+          "source": "D/R0 (adjacent only)"
+        },
+        "vlm_training": {
+          "weight": 6,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "post_training": {
+          "weight": 4,
+          "level": "adjacent",
+          "anchor": "LoRA experiments",
+          "source": "D (exploratory only)"
+        },
+        "dataset": {
+          "weight": 10,
+          "level": "direct",
+          "anchor": "20,000-document",
+          "source": "R0/L0"
+        },
+        "synthetic_data": {
+          "weight": 5,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "benchmarks": {
+          "weight": 7,
+          "level": "direct",
+          "anchor": "Python scoring package",
+          "source": "R0/L0"
+        },
+        "experiment": {
+          "weight": 8,
+          "level": "direct",
+          "anchor": "difficult negatives",
+          "source": "R0/L0/D"
+        },
+        "python": {
+          "weight": 7,
+          "level": "direct",
+          "anchor": "Python/Jupyter annotation tooling",
+          "source": "R0/L0"
+        },
+        "pytorch": {
+          "weight": 5,
+          "level": "adjacent",
+          "anchor": "PyTorch",
+          "source": "R0 (listed skill only)"
+        },
+        "prod": {
+          "weight": 7,
+          "level": "direct",
+          "anchor": "production C# integration",
+          "source": "R0/L0"
+        },
+        "latency_cost": {
+          "weight": 3,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "autonomy": {
+          "weight": 5,
+          "level": "direct",
+          "anchor": "initial five",
+          "source": "R0/D/D2"
+        },
+        "comm": {
+          "weight": 5,
+          "level": "direct",
+          "anchor": "technical report",
+          "source": "R0/L0"
+        }
+      }
+    },
+    "letter": {
+      "words": 356,
+      "lexical_cosine": 0.136158,
+      "semantic_cosine": null,
+      "requirement_coverage": 0.63,
+      "evidence_strength": 0.63,
+      "evidence_density_per_100_words": 17.6966,
+      "oov_feature_fraction": 0.5714,
+      "criterion_details": {
+        "doc_images": {
+          "weight": 8,
+          "level": "direct",
+          "anchor": "annotation software",
+          "source": "R0/L0"
+        },
+        "ocr": {
+          "weight": 6,
+          "level": "direct",
+          "anchor": "evaluated OCR for Asian-language documents",
+          "source": "R0"
+        },
+        "layout_segmentation": {
+          "weight": 6,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "hands_on_training": {
+          "weight": 8,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "vlm_training": {
+          "weight": 6,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "post_training": {
+          "weight": 4,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "dataset": {
+          "weight": 10,
+          "level": "direct",
+          "anchor": "3,331 historical-document ",
+          "source": "R0/L0"
+        },
+        "synthetic_data": {
+          "weight": 5,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "benchmarks": {
+          "weight": 7,
+          "level": "direct",
+          "anchor": "Python evaluation package",
+          "source": "R0/L0"
+        },
+        "experiment": {
+          "weight": 8,
+          "level": "direct",
+          "anchor": "difficult negatives",
+          "source": "R0/L0/D"
+        },
+        "python": {
+          "weight": 7,
+          "level": "direct",
+          "anchor": "Python evaluation package",
+          "source": "R0/L0"
+        },
+        "pytorch": {
+          "weight": 5,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "prod": {
+          "weight": 7,
+          "level": "direct",
+          "anchor": "production C# integration",
+          "source": "R0/L0"
+        },
+        "latency_cost": {
+          "weight": 3,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "autonomy": {
+          "weight": 5,
+          "level": "direct",
+          "anchor": "initial five",
+          "source": "R0/D/D2"
+        },
+        "comm": {
+          "weight": 5,
+          "level": "direct",
+          "anchor": "regression tests and documentation",
+          "source": "R0/L0"
+        }
+      }
+    },
+    "combined": {
+      "words": 1111,
+      "lexical_cosine": 0.115069,
+      "semantic_cosine": null,
+      "requirement_coverage": 0.86,
+      "evidence_strength": 0.775,
+      "evidence_density_per_100_words": 6.9757,
+      "oov_feature_fraction": 0.3451,
+      "criterion_details": {
+        "doc_images": {
+          "weight": 8,
+          "level": "direct",
+          "anchor": "annotation software",
+          "source": "R0/L0"
+        },
+        "ocr": {
+          "weight": 6,
+          "level": "direct",
+          "anchor": "evaluated third-party Asian-language OCR",
+          "source": "R0"
+        },
+        "layout_segmentation": {
+          "weight": 6,
+          "level": "direct",
+          "anchor": "classification, segmentation",
+          "source": "R0/L0"
+        },
+        "hands_on_training": {
+          "weight": 8,
+          "level": "adjacent",
+          "anchor": "FLAN-T5 LoRA",
+          "source": "D/R0 (adjacent only)"
+        },
+        "vlm_training": {
+          "weight": 6,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "post_training": {
+          "weight": 4,
+          "level": "adjacent",
+          "anchor": "LoRA experiments",
+          "source": "D (exploratory only)"
+        },
+        "dataset": {
+          "weight": 10,
+          "level": "direct",
+          "anchor": "20,000-document",
+          "source": "R0/L0"
+        },
+        "synthetic_data": {
+          "weight": 5,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "benchmarks": {
+          "weight": 7,
+          "level": "direct",
+          "anchor": "Python scoring package",
+          "source": "R0/L0"
+        },
+        "experiment": {
+          "weight": 8,
+          "level": "direct",
+          "anchor": "difficult negatives",
+          "source": "R0/L0/D"
+        },
+        "python": {
+          "weight": 7,
+          "level": "direct",
+          "anchor": "Python/Jupyter annotation tooling",
+          "source": "R0/L0"
+        },
+        "pytorch": {
+          "weight": 5,
+          "level": "adjacent",
+          "anchor": "PyTorch",
+          "source": "R0 (listed skill only)"
+        },
+        "prod": {
+          "weight": 7,
+          "level": "direct",
+          "anchor": "production C# integration",
+          "source": "R0/L0"
+        },
+        "latency_cost": {
+          "weight": 3,
+          "level": "gap",
+          "anchor": null,
+          "source": null
+        },
+        "autonomy": {
+          "weight": 5,
+          "level": "direct",
+          "anchor": "initial five",
+          "source": "R0/D/D2"
+        },
+        "comm": {
+          "weight": 5,
+          "level": "direct",
+          "anchor": "technical report",
+          "source": "R0/L0"
+        }
+      }
+    }
+  },
+  "change": "RMMFB in-the-wild candidate corpus count now 106,830, applicant reported; 3,331 classified images unchanged. Letter unchanged from v5."
+}
