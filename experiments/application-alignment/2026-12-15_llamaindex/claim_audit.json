@@ -2,29 +2,209 @@
   "method": "Human documentary review. Both axes must pass: supporting evidence for the claim as written and consistency with prior sources or a documented correction. The program checks exact anchors and reports gate status; it does not infer entailment.",
   "versions": {
     "v1": [
-      {"file":"resume_v1.txt","anchor":"Physicist and applied ML researcher","evidence":"R0: degrees, FamilySearch/CaptionCall/AGI work","historical":"consistent","supported":true},
-      {"file":"letter_v1.txt","anchor":"corpus spanning 12 languages","evidence":"R0: 20,000-document 12-language corpus","historical":"consistent","supported":true},
-      {"file":"letter_v1.txt","anchor":"3,331 labeled images","evidence":"R0/L0: 3,331 dataset","historical":"consistent","supported":true},
-      {"file":"letter_v1.txt","anchor":"production C# system","evidence":"R0/L0: WER package integration","historical":"consistent","supported":true},
-      {"file":"letter_v1.txt","anchor":"annotation tooling","evidence":"R0: AGI Python/Jupyter tooling and evaluation","historical":"consistent","supported":true}
+      {
+        "file": "resume_v1.txt",
+        "anchor": "Physicist and applied ML researcher",
+        "evidence": "R0: degrees, FamilySearch/CaptionCall/AGI work",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "letter_v1.txt",
+        "anchor": "corpus spanning 12 languages",
+        "evidence": "R0: 20,000-document 12-language corpus",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "letter_v1.txt",
+        "anchor": "3,331 labeled images",
+        "evidence": "R0/L0: 3,331 dataset",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "letter_v1.txt",
+        "anchor": "production C# system",
+        "evidence": "R0/L0: WER package integration",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "letter_v1.txt",
+        "anchor": "annotation tooling",
+        "evidence": "R0: AGI Python/Jupyter tooling and evaluation",
+        "historical": "consistent",
+        "supported": true
+      }
     ],
     "v2": [
-      {"file":"resume_v2.txt","anchor":"improved labeling throughput approximately 10x","evidence":"L0, R1p: approximate annotation throughput; not model accuracy","historical":"consistent","supported":true},
-      {"file":"resume_v2.txt","anchor":"first five team members","evidence":"D: one of first five following VP; first to arrive","historical":"new clarification, no contradiction","supported":true},
-      {"file":"resume_v2.txt","anchor":"14B-parameter language model and the RWKV architecture","evidence":"D: studied both; exact RWKV version/size uncertain","historical":"corrects older overbroad fine-tuning bullet","supported":true},
-      {"file":"resume_v2.txt","anchor":"exploratory FLAN-T5 LoRA summarization experiments","evidence":"D and rwkv-lora README; not a validated improvement","historical":"corrects earlier conflation of model study and training results","supported":true},
-      {"file":"resume_v2.txt","anchor":"evaluation leakage from reference answers","evidence":"D: reference answers in evaluation input; mismatch diagnosis","historical":"new clarification, no contradiction","supported":true},
-      {"file":"letter_v2.txt","anchor":"approximately tenfold","evidence":"L0/R1p: annotation throughput, not model performance","historical":"consistent","supported":true},
-      {"file":"letter_v2.txt","anchor":"earliest-arriving member among the first five","evidence":"D: first of initial team members after VP; established company","historical":"new clarification, no contradiction","supported":true},
-      {"file":"letter_v2.txt","anchor":"reference-answer leakage","evidence":"D: exploratory FLAN-T5 experiment diagnosis","historical":"corrects earlier overbroad fine-tuning bullet","supported":true},
-      {"file":"letter_v2.txt","anchor":"studied RWKV and a 14B-parameter model","evidence":"D: study, not claim to have trained these models","historical":"corrected prior résumé implication","supported":true}
+      {
+        "file": "resume_v2.txt",
+        "anchor": "improved labeling throughput approximately 10x",
+        "evidence": "L0, R1p: approximate annotation throughput; not model accuracy",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "resume_v2.txt",
+        "anchor": "first five team members",
+        "evidence": "D: one of first five following VP; first to arrive",
+        "historical": "new clarification, no contradiction",
+        "supported": true
+      },
+      {
+        "file": "resume_v2.txt",
+        "anchor": "14B-parameter language model and the RWKV architecture",
+        "evidence": "D: studied both; exact RWKV version/size uncertain",
+        "historical": "corrects older overbroad fine-tuning bullet",
+        "supported": true
+      },
+      {
+        "file": "resume_v2.txt",
+        "anchor": "exploratory FLAN-T5 LoRA summarization experiments",
+        "evidence": "D and rwkv-lora README; not a validated improvement",
+        "historical": "corrects earlier conflation of model study and training results",
+        "supported": true
+      },
+      {
+        "file": "resume_v2.txt",
+        "anchor": "evaluation leakage from reference answers",
+        "evidence": "D: reference answers in evaluation input; mismatch diagnosis",
+        "historical": "new clarification, no contradiction",
+        "supported": true
+      },
+      {
+        "file": "letter_v2.txt",
+        "anchor": "approximately tenfold",
+        "evidence": "L0/R1p: annotation throughput, not model performance",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "letter_v2.txt",
+        "anchor": "earliest-arriving member among the first five",
+        "evidence": "D: first of initial team members after VP; established company",
+        "historical": "new clarification, no contradiction",
+        "supported": true
+      },
+      {
+        "file": "letter_v2.txt",
+        "anchor": "reference-answer leakage",
+        "evidence": "D: exploratory FLAN-T5 experiment diagnosis",
+        "historical": "corrects earlier overbroad fine-tuning bullet",
+        "supported": true
+      },
+      {
+        "file": "letter_v2.txt",
+        "anchor": "studied RWKV and a 14B-parameter model",
+        "evidence": "D: study, not claim to have trained these models",
+        "historical": "corrected prior r\u00e9sum\u00e9 implication",
+        "supported": true
+      }
     ],
     "v3": [
-      {"file":"resume_v3.txt","anchor":"improved labeling throughput approximately 10x","evidence":"L0/R1p: annotation throughput","historical":"consistent","supported":true},
-      {"file":"resume_v3.txt","anchor":"first five team members","evidence":"D: applicant confirmation","historical":"new clarification, no contradiction","supported":true},
-      {"file":"resume_v3.txt","anchor":"14B-parameter language model and the RWKV architecture","evidence":"D: model study","historical":"corrects earlier overbroad bullet","supported":true},
-      {"file":"resume_v3.txt","anchor":"Exploratory work, not a validated model improvement.","evidence":"D: FLAN-T5 experiments; no valid performance result","historical":"corrects earlier overbroad bullet","supported":true}
+      {
+        "file": "resume_v3.txt",
+        "anchor": "improved labeling throughput approximately 10x",
+        "evidence": "L0/R1p: annotation throughput",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "resume_v3.txt",
+        "anchor": "first five team members",
+        "evidence": "D: applicant confirmation",
+        "historical": "new clarification, no contradiction",
+        "supported": true
+      },
+      {
+        "file": "resume_v3.txt",
+        "anchor": "14B-parameter language model and the RWKV architecture",
+        "evidence": "D: model study",
+        "historical": "corrects earlier overbroad bullet",
+        "supported": true
+      },
+      {
+        "file": "resume_v3.txt",
+        "anchor": "Exploratory work, not a validated model improvement.",
+        "evidence": "D: FLAN-T5 experiments; no valid performance result",
+        "historical": "corrects earlier overbroad bullet",
+        "supported": true
+      }
+    ],
+    "v4": [
+      {
+        "file": "resume_v4.txt",
+        "anchor": "improved labeling throughput approximately 10x",
+        "evidence": "D2: applicant confirms validated internal FamilySearch notes; underlying details confidential; approximate figure only",
+        "historical": "consistent with L0/R1p",
+        "supported": true
+      },
+      {
+        "file": "resume_v4.txt",
+        "anchor": "First to arrive among the initial five",
+        "evidence": "D/D2: earliest team member after VP",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "resume_v4.txt",
+        "anchor": "selected research datasets, scoring and normalization conventions, and a Unix-like tooling environment (Cygwin)",
+        "evidence": "D2: candidate chose datasets, scoring/normalization and Unix-like workflow; Cygwin accepted, RHEL adopted later",
+        "historical": "consistent elaboration; no claim of immediate RHEL adoption",
+        "supported": true
+      },
+      {
+        "file": "resume_v4.txt",
+        "anchor": "mentored interns in applying software engineering to scientific research",
+        "evidence": "D2: candidate taught other interns how to use CS experience for scientific work",
+        "historical": "consistent elaboration",
+        "supported": true
+      },
+      {
+        "file": "resume_v4.txt",
+        "anchor": "spaCy (limited experience)",
+        "evidence": "D2: candidate reports some prior spaCy work",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "resume_v4.txt",
+        "anchor": "AI-assisted research workflows",
+        "evidence": "Current collaborative repository and research work; no specific unverified tool claim",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "resume_v4.txt",
+        "anchor": "Ran exploratory FLAN-T5 LoRA summarization experiments",
+        "evidence": "D: exploratory experiment, architecture and evaluation leakage diagnosis",
+        "historical": "consistent correction; no claim of validated improvement",
+        "supported": true
+      },
+      {
+        "file": "letter_v4.txt",
+        "anchor": "selecting datasets, scoring conventions and software tools, and mentoring interns",
+        "evidence": "D2: candidate chose and taught these scientific tools and practices",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "letter_v4.txt",
+        "anchor": "approximately tenfold",
+        "evidence": "D2: applicant confirms measured internal data; only approximation disclosed",
+        "historical": "consistent",
+        "supported": true
+      },
+      {
+        "file": "letter_v4.txt",
+        "anchor": "including evaluation on held-out data and measuring quality against runtime costs",
+        "evidence": "Future approach, not a historical performance claim",
+        "historical": "consistent",
+        "supported": true
+      }
     ]
   },
-  "inherited": "All remaining factual claims are inherited from R0 or L0, or paraphrases with unchanged scope. V3 preserves V2 cover letter byte-for-byte; V3 resumes compress R0 role descriptions and retain the material V2 lines. Full baseline is provided. New claims checked explicitly above. No independent third-party employment verification."
+  "inherited": "All remaining factual claims are inherited from R0 or L0, or paraphrases with unchanged scope. V3 preserves V2 cover letter byte-for-byte; V3 resumes compress R0 role descriptions and retain the material V2 lines. Full baseline is provided. New claims checked explicitly above. No independent third-party employment verification. V4 retains V3 facts, reorganizes the most applicable experience first, and adds only D2-supported assertions plus a future measurement approach. No internal FamilySearch records disclosed."
 }

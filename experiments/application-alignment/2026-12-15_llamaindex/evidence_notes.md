@@ -10,3 +10,5 @@
 - RMMFB is ongoing. No claimed trained model accuracy, publication, or discovery. NTEC is an ongoing research framework, not completed product.
 
 All claims in V1/V2/V3 are checked against R0 or L0 unless explicitly noted above. This is historical/self-reported evidence, not independent employment verification. A contradiction overrides a historical résumé assertion.
+
+- D2: applicant clarification, late 2026-12-15. The approximate 10x throughput improvement is validated by specific internal FamilySearch notes; exact underlying figures are confidential and not included in public files. CaptionCall: selected Unix-like tooling (Cygwin accepted initially; RHEL adopted later), datasets, scoring and normalization conventions and other scientific tools; mentored interns in applying software engineering to science. Reports limited prior spaCy experience. No independent verification of the private notes is claimed here.

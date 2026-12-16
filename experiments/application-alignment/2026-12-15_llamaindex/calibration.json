@@ -1,0 +1,126 @@
+{
+  "lexical": {
+    "v0/resume": 0.072686,
+    "v0/letter": 0.055886,
+    "v1/resume": 0.075225,
+    "v1/letter": 0.081609,
+    "v2/resume": 0.079917,
+    "v2/letter": 0.108057,
+    "v3/resume": 0.081981,
+    "v3/letter": 0.108057,
+    "v4/resume": 0.084583,
+    "v4/letter": 0.110684,
+    "v3/combined": 0.101599,
+    "v4/combined": 0.10237
+  },
+  "jd_self": 1.0,
+  "seed": 151226,
+  "trials": 40,
+  "controls_note": "Random samples from the posting feature multiset appended to v4 feature counts. Ratio is fraction of posting feature occurrences added, not percent of application prose. A synthetic sensitivity control, not calibration to hiring or cloning outcomes.",
+  "feature_injection": {
+    "0": {
+      "median": 0.10237,
+      "min": 0.10237,
+      "max": 0.10237
+    },
+    "0.05": {
+      "median": 0.137259,
+      "min": 0.132763,
+      "max": 0.14227
+    },
+    "0.1": {
+      "median": 0.174308,
+      "min": 0.162785,
+      "max": 0.180486
+    },
+    "0.25": {
+      "median": 0.269524,
+      "min": 0.257683,
+      "max": 0.282513
+    },
+    "0.5": {
+      "median": 0.405683,
+      "min": 0.393911,
+      "max": 0.412324
+    },
+    "1": {
+      "median": 0.622718,
+      "min": 0.622718,
+      "max": 0.622718
+    }
+  },
+  "phrase_overlap": {
+    "v0/resume": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 722,
+      "fraction": 0.0
+    },
+    "v0/letter": {
+      "longest_exact_word_run": 3,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 330,
+      "fraction": 0.0
+    },
+    "v1/resume": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 689,
+      "fraction": 0.0
+    },
+    "v1/letter": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 213,
+      "fraction": 0.0
+    },
+    "v2/resume": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 761,
+      "fraction": 0.0
+    },
+    "v2/letter": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 296,
+      "fraction": 0.0
+    },
+    "v3/resume": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 669,
+      "fraction": 0.0
+    },
+    "v3/letter": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 296,
+      "fraction": 0.0
+    },
+    "v4/resume": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 685,
+      "fraction": 0.0
+    },
+    "v4/letter": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 306,
+      "fraction": 0.0
+    },
+    "v3/combined": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 953,
+      "fraction": 0.0
+    },
+    "v4/combined": {
+      "longest_exact_word_run": 2,
+      "matching_unique_5grams": 0,
+      "unique_5grams": 982,
+      "fraction": 0.0
+    }
+  }
+}

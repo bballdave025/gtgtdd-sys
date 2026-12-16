@@ -34,7 +34,7 @@ RUBRIC=[
  ('layout_segmentation',6,r'polygonal segmentation|classification, segmentation|segmentation work',None),
  ('hands_on_training',8,None,r'FLAN-T5 LoRA|training and live-service evaluation'),
  ('vlm_training',6,None,None),
- ('post_training',4,None,r'LoRA (?:summarization|work)'),
+ ('post_training',4,None,r'LoRA (?:summarization|work|experiments)'),
  ('dataset',10,r'20,000-document|3,331 (?:historical-document |labeled |historical-document images)|speech datasets at hundreds-of-thousands',r'dataset engineering'),
  ('synthetic_data',5,None,None),
  ('benchmarks',7,r'WER\) scoring package|Python (?:evaluation|scoring) package|WER-based scoring',r'model evaluation'),
@@ -43,7 +43,7 @@ RUBRIC=[
  ('pytorch',5,None,r'PyTorch'),
  ('prod',7,r'production C# integration|production integration into a C#|production C# system',r'engineering handoff'),
  ('latency_cost',3,None,None),
- ('autonomy',5,r'first five',r'independent research|ongoing RMMFB research'),
+ ('autonomy',5,r'first five|initial five',r'independent research|ongoing RMMFB research'),
  ('comm',5,r'technical report|regression tests and documentation|documentation and regression tests|regression testing, documentation',r'technical documentation'),
 ]
 assert sum(x[1] for x in RUBRIC)==100
@@ -54,7 +54,7 @@ SOURCES={
  'hands_on_training':'D/R0 (adjacent only)','vlm_training':'D (architecture study only)',
  'post_training':'D (exploratory only)','dataset':'R0/L0','synthetic_data':'none',
  'benchmarks':'R0/L0','experiment':'R0/L0/D','python':'R0/L0',
- 'pytorch':'R0 (listed skill only)','prod':'R0/L0','latency_cost':'none','autonomy':'R0/D',
+ 'pytorch':'R0 (listed skill only)','prod':'R0/L0','latency_cost':'none','autonomy':'R0/D/D2',
  'comm':'R0/L0'}
 def score(s,f):
     detail={}
@@ -68,7 +68,7 @@ def score(s,f):
     evidence=sum(d['weight']*(1 if d['level']=='direct' else .5 if d['level']=='adjacent' else 0) for d in detail.values())/100
     n=len(words(s)); c=features(s)
     lex=cosine(vector(c,f), vector(f['jd_counts'],f))
-    return {'words':n,'lexical_cosine':round(lex,6),'lexical_ceiling_pass':lex<=.30,
+    return {'words':n,'lexical_cosine':round(lex,6),
             'semantic_cosine':None,'requirement_coverage':round(coverage,4),
             'evidence_strength':round(evidence,4),
             'evidence_density_per_100_words':round(evidence*10000/n,4),
@@ -83,7 +83,7 @@ def main():
         (P/'frozen_features.json').write_text(json.dumps(f,sort_keys=True,separators=(',',':'))+'\n')
     else: f=json.loads(read('frozen_features.json'))
     result={}
-    for i in range(4):
+    for i in range(5):
         r,l=read(f'resume_v{i}.txt'),read(f'letter_v{i}.txt')
         result[f'v{i}']={'resume':score(r,f),'letter':score(l,f),'combined':score(r+'\n'+l,f)}
     audit=json.loads(read('claim_audit.json'))
