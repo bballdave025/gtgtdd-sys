@@ -1,0 +1,9 @@
+David BLACK
+Bountiful, Utah • [contact redacted] • linkedin.com/in/thedavidwblack • github.com/bballdave025
+Dear LlamaIndex team,
+The question that has occupied much of my independent research is how to extract useful evidence from difficult document images before assuming that a recognition system can read them. That is why your applied research position caught my attention. I bring a physicist's approach to measurement, a background in document imaging and speech technology, and experience building the software that makes model evaluations repeatable.
+At FamilySearch, I built annotation software for classification, segmentation and transcription, helped assemble a corpus spanning 12 languages, and evaluated OCR for Asian-language documents. My ongoing RMMFB research addresses fragments reused in historical bookbindings. I have curated 3,331 labeled images with provenance, difficult negatives and scripted checks, and recovered a much larger candidate collection. The challenges include incomplete writing, different visual scales and ambiguous labels.
+At CaptionCall/Sorenson, I built and maintained a Python scoring package for approximately three years, supported its integration into a production C# system, and provided regression tests and documentation. More recently, at Amazon AGI Data Services, I built annotation tooling and investigated evaluation criteria and model-behavior failures.
+I would welcome an opportunity to bring that combination of document-domain experience, rigorous evaluation and research software engineering to LlamaIndex.
+Sincerely,
+David Black

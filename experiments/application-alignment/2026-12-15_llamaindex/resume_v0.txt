@@ -1,0 +1,65 @@
+David BLACK
+Applied Machine Learning | Research Engineering | Scientific Computing
+Bountiful, Utah | [contact redacted]
+linkedin.com/in/thedavidwblack | github.com/bballdave025
+PROFILE
+Computational scientist and applied machine learning researcher with experience in scientific computing, speech and language technology, computer vision, model evaluation, and research software. Builds reproducible data and evaluation workflows, resolves ambiguous technical problems, and communicates findings across research and engineering teams.
+PROFESSIONAL EXPERIENCE
+Amazon AGI Data Services | Machine Learning Data Associate III
+Boston, MA | November 2025 - October 2026
+• Developed Python/Jupyter annotation tooling, with components used in an internal dataflow; investigated filename-encoding problems and delivered a technical report.
+• Analyzed evaluation-rubric dependencies and their implications for interpreting feedback used in AI learning.
+• Performed reasoning-intensive annotation and evaluation supporting frontier AI systems, applying technical judgment to ambiguous cases and model-behavior failures.
+CaptionCall / Sorenson | Speech Science and ML Researcher, contractor
+Salt Lake City, UT | May 2018 - March 2023
+• Built and maintained a Python transcript-normalization and word-error-rate (WER) scoring package for approximately three years; supported production C# integration, regression testing, documentation, and handoff.
+• Managed speech datasets at hundreds-of-thousands-of-files scale; investigated difficult errors and helped colleagues troubleshoot research tools and build environments.
+• Built WER-based scoring and error-analysis workflows for training and live-service evaluation; developed Python/Pandas and Unix data-analysis utilities.
+• Collaborated across research, engineering, product, legal, and advocacy teams on data acquisition, privacy, and evaluation under FCC/ADA constraints.
+TECHNICAL STRENGTHS
+Research software development, scientific measurement, data-centric AI, and reproducible evaluation.
+Experienced in building tools that support annotation, quality assurance, and engineering handoff.
+PROFESSIONAL EXPERIENCE (CONTINUED)
+FamilySearch | Data Analyst and ML Research Collaboration, contractor
+Salt Lake City, UT | 2016 - 2017; subsequent volunteer research
+• Developed and extended object-oriented Java annotation tools supporting image classification, polygonal segmentation, transcription, and XML output; incorporated annotator feedback and checked image/metadata consistency.
+• Helped create a roughly 20,000-document, 12-language corpus as one of three main contributors; developed classification and data-preparation workflows.
+• Built catalog-derived metadata and batched archival-image acquisition workflows at multi-million-image scale; evaluated third-party Asian-language OCR with Java/JNI/C++ interfaces.
+• Prepared feasibility and risk analyses for international archival-data initiatives, considering technical constraints, volunteer capacity, privacy, and historical naming conventions.
+UC Riverside / PHENIX Collaboration | Graduate Research Assistant
+Riverside, CA / Brookhaven National Laboratory | 2010 - 2013
+• Investigated particle-identification measurements and detector modeling; developed database-backed diagnostics for scientific data processing using Perl and PostgreSQL.
+• Wrote and extended C++ numerical simulation and analysis code on Linux, including GEANT/PYTHIA workflows; used build and debugging tools to support scientific processing.
+• Supported heavy-ion data flow and near-real-time quality assurance at RHIC; collaborated with detector and data-acquisition specialists on production diagnostics.
+• Contributed to 27 PHENIX particle-physics publications.
+ADDITIONAL EXPERIENCE
+Snow College | Physics / Mathematics Instructor
+Ephraim, UT | 2014 - 2015
+• Taught college-level physics and mathematics, explaining technical concepts to students with varied preparation.
+Kindex | Metadata / Search Consulting
+Utah | 2023
+• Worked on metadata, search, and historical-record problems at the intersection of structured data and archival discovery.
+Amazon SLC4 | Fulfillment Operations
+Salt Lake City, UT | 2023 - 2025
+• Worked in high-throughput production operations before returning to technical AI work at Amazon AGI Data Services.
+SELECTED RESEARCH
+RMMFB | Reused manuscript material in historical imagery
+Research with a coauthor; manuscript and model experiments ongoing
+• Curated 3,331 historical-document images with task-specific labels, difficult negatives, provenance tracking, and scripted quality assurance.
+• Recovered a 41,790-image candidate corpus and developed acquisition and filtering workflows for historical imagery.
+• Investigating classification, segmentation, multi-resolution preprocessing and model evaluation for difficult manuscript fragments.
+NTEC | Nyquist Text Existence
+Independent research
+• Developing a model-agnostic framework for determining whether sampled or downsampled imagery retains evidence of writing before OCR or recognition.
+• Investigating gradient and Fourier descriptors, sampling limits, and negative controls; public preregistration and addenda on OSF.
+TECHNICAL SKILLS
+Programming and systems: Python, Java, C++, SQL/PostgreSQL, Bash/Linux/Unix, Perl, Git, XML/JSON; experience with gcc/g++, make/CMake, gdb and valgrind.
+Scientific and ML tools: NumPy, SciPy, Pandas, scikit-learn, OpenCV, Jupyter, PyTorch, TensorFlow/Keras; prior MATLAB and Mathematica.
+Methods: speech recognition, computer vision, document analysis, experimental design, statistical analysis, dataset curation, annotation, error analysis, model evaluation, regression testing, reproducibility and technical documentation.
+EDUCATION
+M.S. Physics, University of California, Riverside
+B.S. Physics, Brigham Young University - minors in Mathematics and French
+RESEARCH OUTPUTS & INTELLECTUAL PROPERTY
+Contributed to 27 PHENIX particle-physics publications.
+U.S. Patent 11,017,778, Switching Between Speech Recognition Systems (May 2021).
+Public GitHub portfolio: github.com/bballdave025. RMMFB manuscript in preparation; NTEC preregistration and addenda on OSF.

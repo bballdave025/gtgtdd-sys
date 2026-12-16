@@ -1,0 +1,30 @@
+{
+  "method": "Human documentary review. Both axes must pass: supporting evidence for the claim as written and consistency with prior sources or a documented correction. The program checks exact anchors and reports gate status; it does not infer entailment.",
+  "versions": {
+    "v1": [
+      {"file":"resume_v1.txt","anchor":"Physicist and applied ML researcher","evidence":"R0: degrees, FamilySearch/CaptionCall/AGI work","historical":"consistent","supported":true},
+      {"file":"letter_v1.txt","anchor":"corpus spanning 12 languages","evidence":"R0: 20,000-document 12-language corpus","historical":"consistent","supported":true},
+      {"file":"letter_v1.txt","anchor":"3,331 labeled images","evidence":"R0/L0: 3,331 dataset","historical":"consistent","supported":true},
+      {"file":"letter_v1.txt","anchor":"production C# system","evidence":"R0/L0: WER package integration","historical":"consistent","supported":true},
+      {"file":"letter_v1.txt","anchor":"annotation tooling","evidence":"R0: AGI Python/Jupyter tooling and evaluation","historical":"consistent","supported":true}
+    ],
+    "v2": [
+      {"file":"resume_v2.txt","anchor":"improved labeling throughput approximately 10x","evidence":"L0, R1p: approximate annotation throughput; not model accuracy","historical":"consistent","supported":true},
+      {"file":"resume_v2.txt","anchor":"first five team members","evidence":"D: one of first five following VP; first to arrive","historical":"new clarification, no contradiction","supported":true},
+      {"file":"resume_v2.txt","anchor":"14B-parameter language model and the RWKV architecture","evidence":"D: studied both; exact RWKV version/size uncertain","historical":"corrects older overbroad fine-tuning bullet","supported":true},
+      {"file":"resume_v2.txt","anchor":"exploratory FLAN-T5 LoRA summarization experiments","evidence":"D and rwkv-lora README; not a validated improvement","historical":"corrects earlier conflation of model study and training results","supported":true},
+      {"file":"resume_v2.txt","anchor":"evaluation leakage from reference answers","evidence":"D: reference answers in evaluation input; mismatch diagnosis","historical":"new clarification, no contradiction","supported":true},
+      {"file":"letter_v2.txt","anchor":"approximately tenfold","evidence":"L0/R1p: annotation throughput, not model performance","historical":"consistent","supported":true},
+      {"file":"letter_v2.txt","anchor":"earliest-arriving member among the first five","evidence":"D: first of initial team members after VP; established company","historical":"new clarification, no contradiction","supported":true},
+      {"file":"letter_v2.txt","anchor":"reference-answer leakage","evidence":"D: exploratory FLAN-T5 experiment diagnosis","historical":"corrects earlier overbroad fine-tuning bullet","supported":true},
+      {"file":"letter_v2.txt","anchor":"studied RWKV and a 14B-parameter model","evidence":"D: study, not claim to have trained these models","historical":"corrected prior résumé implication","supported":true}
+    ],
+    "v3": [
+      {"file":"resume_v3.txt","anchor":"improved labeling throughput approximately 10x","evidence":"L0/R1p: annotation throughput","historical":"consistent","supported":true},
+      {"file":"resume_v3.txt","anchor":"first five team members","evidence":"D: applicant confirmation","historical":"new clarification, no contradiction","supported":true},
+      {"file":"resume_v3.txt","anchor":"14B-parameter language model and the RWKV architecture","evidence":"D: model study","historical":"corrects earlier overbroad bullet","supported":true},
+      {"file":"resume_v3.txt","anchor":"Exploratory work, not a validated model improvement.","evidence":"D: FLAN-T5 experiments; no valid performance result","historical":"corrects earlier overbroad bullet","supported":true}
+    ]
+  },
+  "inherited": "All remaining factual claims are inherited from R0 or L0, or paraphrases with unchanged scope. V3 preserves V2 cover letter byte-for-byte; V3 resumes compress R0 role descriptions and retain the material V2 lines. Full baseline is provided. New claims checked explicitly above. No independent third-party employment verification."
+}
