@@ -45,6 +45,7 @@ Continue from the current LlamaIndex application checkpoint without redoing the 
 - Continue with minimal re-derivation. Reinterpret only when explicitly requested.
 - Public repository: do not put private correspondence, recruiter contact details, personal financial/health details, application credentials, original private files, or proprietary/employer data here.
 - The checkpoint records conversation-derived status, not a fresh audit of Drive, application portals, trackers or email.
+- Dave note -- we hit the chat limit in the middle of preparing the final resume version, which is now complete and at [BLACK-David_Resume_LlamaIndex_2026-12-16_2pg_v6.pdf](https://drive.google.com/file/d/1VW4oPTnWo1FEAr-wng7BoZn0RA3bxM7b/view). Do check it once.
 
 *ENDOF: Context Document Header*
 
